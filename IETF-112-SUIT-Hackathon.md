@@ -16,8 +16,8 @@ Nov. 2
  - 09:30-10:00 CET : Welcome
  - 10:00-11:00 CET : SUIT hands-on with RIOT: a walkthrough (Koen Zandberg, Inria)
  - 11:00-12:00 CET : Integrating crypto with the PSA Crypto API (Hannes Tschofenig, Arm)
- - 11:00-14:00 CET : other presentations (details to appear)
- - 13:00-16:00 CET : Hacking
+ - 12:00-14:00 CET : other presentations & lunch break (details to appear)
+ - 14:00-16:00 CET : Hacking
  - 16:00 - 17:00 CET : D1 Debrief
 
 Nov. 3
