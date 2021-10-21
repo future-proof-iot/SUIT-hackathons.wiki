@@ -9,12 +9,13 @@
 We are planning to ... TBD
 
 - *Remote participation*:
-For remote participation we will use a Gather.town space (contact: Emmanuel <emmanuel.baccelli@inria.fr> and Hannes <hannes.tschofenig@arm.com>). The details will follow.
+For remote participation we will use a Gather.town space (contact: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes Tschofenig <hannes.tschofenig@arm.com>). More details will follow.
 
 ### Agenda
 Nov. 2
  - 09:30-10:00 CET : Welcome
- - 10:00-11:00 CET : SUIT hands-on with RIOT: a walkthrough
+ - 10:00-11:00 CET : SUIT hands-on with RIOT: a walkthrough (Koen Zandberg, Inria)
+ - 11:00-12:00 CET : Integrating crypto with the PSA Crypto API (Hannes Tschofenig, Arm)
  - 11:00-14:00 CET : other presentations (details to appear)
  - 13:00-16:00 CET : Hacking
  - 16:00 - 17:00 CET : D1 Debrief
