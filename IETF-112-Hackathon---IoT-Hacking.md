@@ -1,0 +1,35 @@
+
+# SUIT Hackathon 
+
+- *Date*: Nov. 2-4 2021
+
+- *Location*: Online
+
+- *Activities*: 
+We are planning to prototype various IETF protocols used by IoT devices. For a more detailed description see the hackathon project at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon
+
+- *Remote participation*:
+For remote participation we will use a Gather.Town space (contact: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes Tschofenig <hannes.tschofenig@arm.com>). More details will follow.
+
+### Agenda
+
+Nov. 2
+ - 09:30-10:00 CET : Welcome
+ - 10:00-11:00 CET : Indroduction to RIOT and a SUIT implementation hands-on (Koen Zandberg, Inria)
+ - 11:00-12:00 CET : Integrating crypto with the PSA Crypto API (Hannes Tschofenig, Arm)
+ - 12:00-14:00 CET : Lunch break
+ - 14:00-16:00 CET : Hacking
+ - 16:00-17:00 CET : Day1 Debrief
+
+(If you would like to give a presentation, please let us know.)
+
+Nov. 3
+ - 10:00 - 16:00 CET : Hacking
+ - 16:00 - 17:00 CET : Day 2 Debrief
+
+Nov. 4
+ - 10:00 - 16:00 CET : Hacking
+ - 16:00 - 17:00 CET : Hackthon Debrief & Conclusions
+
+### Interop/Hackthon Setup
+- More information links etc. will be made available on-the-fly on this [pad](https://notes.inria.fr/Z6hbZ7ObQX-fUqBSxnzzww#).
