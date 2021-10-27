@@ -1,5 +1,5 @@
 
-# SUIT Hackathon 
+# SUIT Hackathon / IoT Hacking @ IETF 112
 
 - *Date*: Nov. 2-4 2021
 
