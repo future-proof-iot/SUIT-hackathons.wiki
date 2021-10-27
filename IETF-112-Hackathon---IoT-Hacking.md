@@ -14,12 +14,11 @@ For remote participation we will use a Gather.Town space (contact: Emmanuel Bacc
 ### Agenda
 
 Nov. 2
- - 09:30-10:00 CET : Welcome
- - 10:00-11:00 CET : Introduction to RIOT and a SUIT implementation hands-on (Koen Zandberg, Inria)
- - 11:00-12:00 CET : Integrating crypto with the PSA Crypto API (Hannes Tschofenig, Arm)
- - 12:00-14:00 CET : Lunch break
- - 14:00-16:00 CET : Hacking
- - 16:00-17:00 CET : Day1 Debrief
+ - 14:00-14:30 CET : Welcome
+ - 14:30-15:00 CET : SUIT, an overview (Brendan Moran, Arm)
+ - 15:00-16:00 CET : Introduction to RIOT and a SUIT implementation hands-on (Koen Zandberg, Inria)
+ - 16:00-17:00 CET : Integrating crypto with the PSA Crypto API (Hannes Tschofenig, Arm)
+ - 17:00-17:30 CET : Open mike / Debrief
 
 (If you would like to give a presentation, please let us know.)
 
