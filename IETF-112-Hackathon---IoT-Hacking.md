@@ -13,9 +13,9 @@ Contact & Questions: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes T
 ### Agenda
 
 Nov. 2
- - 14:00-14:30 CET : Welcome
+ - 14:00-14:30 CET : Welcome + Open mike
  - 14:30-15:00 CET : SUIT, an overview (Brendan Moran, Arm)
- - 15:00-16:00 CET : Introduction to RIOT and a SUIT implementation hands-on (Koen Zandberg, Inria)
+ - 15:00-16:00 CET : Walkthrough RIOT + SUIT implementation hands-on (Koen Zandberg, Inria)
  - 16:00-17:00 CET : Integrating crypto with the PSA Crypto API (Hannes Tschofenig, Arm)
  - 17:00-17:30 CET : Open mike / Debrief
 
