@@ -8,6 +8,8 @@
 - *Activities*: 
 We are planning to prototype various IETF protocols used by IoT devices. Technologies include firmware updates, secure boot, communication security, attestation, device management, etc. For a more detailed description see the hackathon project at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon
 
+- *Project List*: https://notes.inria.fr/Z6hbZ7ObQX-fUqBSxnzzww#
+
 Contact & Questions: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes Tschofenig <hannes.tschofenig@arm.com>). 
 
 ### Agenda
