@@ -9,7 +9,7 @@
 We are planning to prototype various IETF protocols used by IoT devices. Technologies include firmware updates, secure boot, communication security, attestation, device management, etc. For a more detailed description see the hackathon project at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon
 
 - *Remote participation*:
-For remote participation we will use this Gather.Town [space](https://gather.town/app/j9xSA3A51lTrbIAU/SUIT-hckthn-rooftop). Contact & Questions: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes Tschofenig <hannes.tschofenig@arm.com>). 
+For remote participation we will use this Webex [room](https://fu-berlin.webex.com/fu-berlin-en/j.php?MTID=mb9ff4f934de5cd27638df9710d76326a). Contact & Questions: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes Tschofenig <hannes.tschofenig@arm.com>). 
 
 ### Agenda
 
