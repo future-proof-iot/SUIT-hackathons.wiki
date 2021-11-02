@@ -16,9 +16,9 @@ Contact & Questions: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes T
 
 Nov. 2
  - 14:00-14:30 CET : Welcome + Open mike
- - 14:30-15:00 CET : SUIT, an overview (Brendan Moran, Arm)
- - 15:00-16:00 CET : [Walkthrough RIOT + SUIT implementation hands-on](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/slides/suit-hackathon-IETF112/RIOT-SUIT-Walkthrough-Koen.pdf) (Koen Zandberg, Inria)
- - 16:00-17:00 CET : [Integrating crypto with the PSA Crypto API](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/slides/suit-hackathon-IETF112/PSA-Crypto-API-Hannes.pdf) (Hannes Tschofenig, Arm)
+ - 14:30-15:00 CET : SUIT, an overview (Brendan Moran, Arm) [[SLIDES](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/slides/suit-hackathon-IETF112/SUIT-mbed-Brendan.pdf)] [[VIDEO](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/videos/suit-hackathon-IETF112/SUIT-mbed-Brendan.mp4)] 
+ - 15:00-16:00 CET : Walkthrough RIOT + SUIT implementation hands-on (Koen Zandberg, Inria) [[SLIDES](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/slides/suit-hackathon-IETF112/RIOT-SUIT-Walkthrough-Koen.pdf)] [[VIDEO](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/videos/suit-hackathon-IETF112/RIOT-SUIT-Walkthrough-Koen.mp4)] 
+ - 16:00-17:00 CET : Integrating crypto with the PSA Crypto AP (Hannes Tschofenig, Arm) [[SLIDES](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/slides/suit-hackathon-IETF112/PSA-Crypto-API-Hannes.pdf)] [[VIDEO](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/videos/suit-hackathon-IETF112/PSA-Crypto-API-Hannes.mp4)] 
  - 17:00-17:30 CET : Open mike / Debrief
 
 (If you would like to give a presentation, please let us know.)
