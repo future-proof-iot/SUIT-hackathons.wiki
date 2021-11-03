@@ -3,12 +3,10 @@
 
 - *Date*: Nov. 2-5 2021
 
-- *Location*: Online -- **via this Webex [room](https://fu-berlin.webex.com/fu-berlin-en/j.php?MTID=mb9ff4f934de5cd27638df9710d76326a).**
+- *Location*: Online -- **Webex link for tutorials: https://fu-berlin.webex.com/fu-berlin-en/j.php?MTID=mb9dae63de0a10cda55f769d137407c92**
 
 - *Activities*: 
 We are planning to prototype various IETF protocols used by IoT devices. Technologies include firmware updates, secure boot, communication security, attestation, device management, etc. For a more detailed description see the hackathon project at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon
-
-- *Project List*: https://notes.inria.fr/Z6hbZ7ObQX-fUqBSxnzzww#
 
 Contact & Questions: Emmanuel Baccelli <emmanuel.baccelli@inria.fr> and Hannes Tschofenig <hannes.tschofenig@arm.com>). 
 
@@ -25,14 +23,16 @@ Nov. 3 (Wednesday)
  - 10:00 - 17:00 CET : Hacking
 
 Nov. 4 (Thursday)
- - 10:00 - 16:00 CET : Hacking
- - 16:00 - 17:00 CET : Hackthon Debrief & Conclusions
+ - 10:00 - 14:00 CET : Hacking
+ - ** 14:00 - 14:30 CET: libcsuit Introduction and Demo (Ken Takayama) **
+ - ** 14:30 - 15:00 CET: PSA Crypto API in RIOT (Lena Boeckmann, HAW Hamburg) **
+ - 15:00 - 15:30: Hackathon Mid-Term Debrief
 
 Nov. 5 (Friday)
  - 10:00 - 15:00 CET : Hacking
  - 15:00 - 17:00 Hackathon Closing (presentations; links are available at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon)  
 
+### Projects
 
+Information about project ideas are described in this [pad](https://notes.inria.fr/Z6hbZ7ObQX-fUqBSxnzzww#).
 
-### Interop/Hackthon Setup
-- More information links etc. will be made available on-the-fly on this [pad](https://notes.inria.fr/Z6hbZ7ObQX-fUqBSxnzzww#).
