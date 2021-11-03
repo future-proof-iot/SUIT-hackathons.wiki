@@ -21,15 +21,18 @@ Nov. 2
  - 16:00-17:00 CET : Integrating crypto with the PSA Crypto AP (Hannes Tschofenig, Arm) [[SLIDES](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/slides/suit-hackathon-IETF112/PSA-Crypto-API-Hannes.pdf)] [[VIDEO](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/videos/suit-hackathon-IETF112/PSA-Crypto-API-Hannes.mp4)] 
  - 17:00-17:30 CET : Open mike / Debrief
 
-(If you would like to give a presentation, please let us know.)
+Nov. 3 (Wednesday)
+ - 10:00 - 17:00 CET : Hacking
 
-Nov. 3
- - 10:00 - 16:00 CET : Hacking
- - 16:00 - 17:00 CET : Day 2 Debrief
-
-Nov. 4
+Nov. 4 (Thursday)
  - 10:00 - 16:00 CET : Hacking
  - 16:00 - 17:00 CET : Hackthon Debrief & Conclusions
+
+Nov. 5 (Friday)
+ - 10:00 - 15:00 CET : Hacking
+ - 15:00 - 17:00 Hackathon Closing (presentations; links are available at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon)  
+
+
 
 ### Interop/Hackthon Setup
 - More information links etc. will be made available on-the-fly on this [pad](https://notes.inria.fr/Z6hbZ7ObQX-fUqBSxnzzww#).
