@@ -1,7 +1,7 @@
 
 # SUIT Hackathon / IoT Hacking @ IETF 112
 
-- *Date*: Nov. 2-4 2021
+- *Date*: Nov. 2-5 2021
 
 - *Location*: Online -- **via this Webex [room](https://fu-berlin.webex.com/fu-berlin-en/j.php?MTID=mb9ff4f934de5cd27638df9710d76326a).**
 
