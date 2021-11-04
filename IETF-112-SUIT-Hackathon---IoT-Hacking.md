@@ -23,8 +23,9 @@ Nov. 3 (Wednesday)
 
 Nov. 4 (Thursday)
  - 10:00 - 14:00 CET : Hacking
- - ** 14:00 - 14:30 CET: libcsuit Introduction and Demo (Ken Takayama) **
- - ** 14:30 - 15:00 CET: PSA Crypto API in RIOT (Lena Boeckmann, HAW Hamburg) **
+ - 14:00 - 14:30 CET: CANCELLED libcsuit Introduction and Demo (Ken Takayama)
+ - 14:30 - 15:00 CET: PSA Crypto API in RIOT (Lena Boeckmann, HAW Hamburg) [[SLIDES](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/slides/suit-hackathon-IETF112/psa-Lena.pdf)] [[VIDEO](https://github.com/future-proof-iot/SUIT-hackathons/raw/main/videos/suit-hackathon-IETF112/psa-Lena.mp4)] 
+
  - 15:00 - 15:30: Hackathon Mid-Term Debrief
 
 Nov. 5 (Friday)
