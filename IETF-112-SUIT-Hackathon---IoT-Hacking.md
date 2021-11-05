@@ -29,8 +29,8 @@ Nov. 4 (Thursday)
  - 15:00 - 15:30: Hackathon Mid-Term Debrief
 
 Nov. 5 (Friday)
- - 10:00 - 15:00 CET : Hacking
- - 15:00 - 17:00 Hackathon Closing (presentations; links are available at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon)  
+ - 10:00 - 12:00 CET : Hacking
+ - 12:00 - 16:00 Hackathon Closing with results presentations; the MeetEcho link can be found at https://trac.ietf.org/trac/ietf/meeting/wiki/112hackathon)
 
 ## Projects
 
